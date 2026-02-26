@@ -1,0 +1,9 @@
+{
+  "_note": "BD Accuri C6, 488 nm laser. theta_fs_max and theta_ss_max from NA=0.49 (arcsin(0.49)*180/pi ~ 29.4 deg).",
+  "wavelength_nm": 488.0,
+  "theta_fs_min_deg": 0.7,
+  "theta_fs_max_deg": 29.4,
+  "theta_ss_max_deg": 29.4,
+  "n_medium": 1.337,
+  "n_particle": 1.468
+}

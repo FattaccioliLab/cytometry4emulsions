@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "cytometry4emulsions"
+version = "0.1.0"
+description = "Size and fluorescence analysis of emulsion droplets by flow cytometry using Mie scattering theory"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Jacques Fattaccioli", email = "jacques.fattaccioli@ens.fr" },
+]
+keywords = ["flow cytometry", "emulsions", "Mie scattering", "microfluidics", "biophysics"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "pandas>=1.4",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "jupyter", "ipykernel", "nbformat"]
+
+[project.urls]
+Repository = "https://github.com/FattaccioliLab/cytometry4emulsions"

@@ -1,0 +1,9 @@
+{
+  "_note": "BD FACSCalibur, 488 nm Argon laser. Parameters from Fattaccioli et al., Soft Matter 2009.",
+  "wavelength_nm": 488.0,
+  "theta_fs_min_deg": 0.716,
+  "theta_fs_max_deg": 3.954,
+  "theta_ss_max_deg": 52.38,
+  "n_medium": 1.337,
+  "n_particle": 1.468
+}
